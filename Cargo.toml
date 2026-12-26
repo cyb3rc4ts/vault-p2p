@@ -1,0 +1,17 @@
+[package]
+name = "vault"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.91"
+
+[dependencies]
+anyhow = "1"
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+getrandom = "0.3"
+hkdf = "0.12"
+iroh = "1"
+rpassword = "7"
+sha2 = "0.10"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "signal", "time"] }
+zeroize = "1"

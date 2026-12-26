@@ -1,0 +1,7 @@
+/target
+vault-data*/
+*.vault
+*.log
+*.corrompu
+*.lock
+!Cargo.lock
